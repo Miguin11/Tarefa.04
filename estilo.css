@@ -1,0 +1,35 @@
+        body {
+            background-color:rgb(252, 252, 252);
+                   
+        }
+
+        #cabeçalho {
+            background-color: rgb(0, 1, 57);
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+        #vitamina1, #vitamina2, #vitamina3, #vitamina4, #vitamina5, #vitamina6 {
+            margin-left: 6%;
+            margin-right: 6%;
+            
+            }
+        .zero-lactose {
+            text-align: center;
+        }
+        .imagem {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0;
+        }
+        .final {
+            background-color: rgb(0, 1, 57);
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+        .conteudo {
+            border: 5px ;
+            padding: 20px;
+            margin: 20px;
+            background-color: rgb(255, 246, 208);
+        }
